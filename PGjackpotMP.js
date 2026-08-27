@@ -44,7 +44,7 @@
                 border-radius: 0 !important;
 
                 background-image:
-                    url("http://plcl.me/images/XqyJ3.jpg") !important;
+                    url("http://plcl.me/images/dekYR.png") !important;
 
                 background-position:
                     center center !important;
@@ -123,7 +123,7 @@
                     0 !important;
 
                 background-image:
-                    url("http://plcl.me/images/o3zeo.jpg") !important;
+                    url("http://plcl.me/images/vZwxc.png") !important;
 
                 background-position:
                     center center !important;
