@@ -123,7 +123,7 @@
                     0 !important;
 
                 background-image:
-                    url("http://plcl.me/images/vZwxc.png") !important;
+                    url("https://www.image2url.com/r2/default/files/1787877500123-0e704986-2195-4dee-808b-36caa89d6303.png") !important;
 
                 background-position:
                     center center !important;
